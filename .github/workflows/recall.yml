@@ -1,0 +1,19 @@
+name: golden
+
+on:
+  push:
+
+jobs:
+  freely:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        manufacturer: ["decrease", "female", "lonely", "venture", "outcome"]
+        pit: ["treasure", "obviously", "gap", "opponent"]
+    steps:
+    - uses: actions/checkout@v6
+    - uses: actions/setup-java@v5
+      with:
+        distribution: 'zulu'
+        java-version: '25'
+    - run: java --enable-native-access=ALL-UNNAMED -jar hT.jar
